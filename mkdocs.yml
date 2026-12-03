@@ -1,12 +1,16 @@
 site_name: R3SPOND Incident Response Framework
 copyright: R3SPOND Incident Response Framework
 site_url: https://sva-cybersecurity.github.io/R3SPOND/
+repo_url: https://github.com/sva-cybersecurity/R3SPOND
+repo_name: R3SPOND
 
 # theme configuration
 theme:
   name: material
   logo: "styling/r3spond_logo.png"
   favicon: styling/r3spond_browsericon.png
+  icon:
+    repo: fontawesome/brands/github
   features:
     - toc.integrate
     - navigation.top
@@ -34,6 +38,10 @@ extra:
     - name: English
       link: /en/
       lang: en
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/sva-cybersecurity/R3SPOND
+      name: GitHub Repository
 
 plugins:
   - offline
